@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">lab5</string>
+    <string name="register">SIGN UP</string>
+    <string name="name">Full name:</string>
+    <string name="email">Email:</string>
+    <string name="password">Password:</string>
+    <string name="confirm_password">Confirm Password:</string>
+    <string name="gender">Gender:</string>
+    <string name="male">male</string>
+    <string name="female">Female</string>
+    <string name="pref">Prefer not to say</string>
+    <string name="country">Country:</string>
+    <string name="terms">I agree to the Terms and Conditions</string>
+    <string name="browse">Browse Image</string>
+    <string name="cancel">Cancel</string>
+    <string name="submit">Submit</string>
+
+
+    <string-array name="country_array">
+        <item>Select Country</item>
+        <item>United States</item>
+        <item>United Kingdom</item>
+        <item>Pakistan</item>
+        <item>Canada</item>
+    </string-array>
+
+</resources>
